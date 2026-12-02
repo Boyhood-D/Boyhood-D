@@ -1,8 +1,10 @@
 <h1 align="center">Boyhood</h1>
 <p align="center"><strong>Independent software projects</strong><br>Personal projects in aviation, space, and Swiss rail.</p>
-<p align="center"><a href="#featured-project--railview-switzerland">RailView Switzerland</a> · <a href="https://github.com/Boyhood-D/Airview">Airview</a> · <a href="https://github.com/Boyhood-D/Boyhood-Project-public">Project directory</a></p>
+<p align="center"><a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a> · <a href="https://github.com/Boyhood-D/Airview">Airview</a> · <a href="https://github.com/Boyhood-D/Boyhood-Project-public">Project directory</a></p>
 
 ## Featured project — RailView Switzerland
+
+[View the repository](https://github.com/Boyhood-D/railview-switzerland)
 
 **An interactive map for following passenger trains across Switzerland.**
 
