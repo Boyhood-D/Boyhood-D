@@ -1,40 +1,46 @@
-<h1 align="center">Boyhood</h1>
-<p align="center"><strong>Independent software for aviation, space and Swiss rail</strong><br>Free, focused tools built on public data — no account, no subscription.</p>
-<p align="center"><a href="https://github.com/Boyhood-D/Airview">Airview</a> · <a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a> · <a href="https://github.com/Boyhood-D/Boyhood-Project-public">Project directory</a></p>
+<p align="center"><img src="docs/readme/banner.png" alt="Boyhood: passionate about technology and new solutions"></p>
+
+## Hello, I'm Boyhood
+
+**I'm passionate about technology and new solutions.** I turn public data into free, clear tools that anyone can open and explore, from aircraft and satellites to Swiss trains.
 
 ## Projects
 
-| | Project | What it does | Platform | Latest |
-| --- | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/Boyhood-D/Airview/main/assets/logo.svg" width="40" alt="Airview logo"> | **[Airview](https://github.com/Boyhood-D/Airview)** | Follow publicly received aircraft on detailed maps and explore calculated satellite orbits on a separate globe. | Windows 10/11 · Portable · Electron | [v2.3.0](https://github.com/Boyhood-D/Airview/releases/latest) |
-| <img src="https://raw.githubusercontent.com/Boyhood-D/railview-switzerland/main/public/railview.svg" width="40" alt="RailView logo"> | **[RailView Switzerland](https://github.com/Boyhood-D/railview-switzerland)** | Explore the Swiss passenger rail network and follow scheduled trains with estimated positions. | Browser · Standalone HTML | [v0.4.0](https://github.com/Boyhood-D/railview-switzerland/releases/latest) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Boyhood-D/Airview"><img src="https://raw.githubusercontent.com/Boyhood-D/Airview/main/docs/readme/banner.png" alt="Airview"></a>
+<h3><a href="https://github.com/Boyhood-D/Airview">Airview</a></h3>
+<p>Follow aircraft on a detailed map and explore satellites around a rotating Earth.</p>
+<p><strong>Windows · Portable · Electron</strong></p>
+<p><a href="https://github.com/Boyhood-D/Airview/releases/latest">Download</a> · <a href="https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md">User guide</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Boyhood-D/railview-switzerland"><img src="https://raw.githubusercontent.com/Boyhood-D/railview-switzerland/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
+<h3><a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a></h3>
+<p>Watch passenger trains move across Switzerland and follow one to its next stops.</p>
+<p><strong>Browser · Works offline · JavaScript</strong></p>
+<p><a href="https://boyhood-d.github.io/railview-switzerland/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview-switzerland/releases/latest">Downloads</a></p>
+</td>
+</tr>
+</table>
 
-### Airview
+## How I build
 
-**A free, portable Windows application for exploring aircraft and satellites.**
+- **Clear:** focused screens that show useful information first.
+- **Honest:** visible sources, with estimates labelled as estimates.
+- **Open to everyone:** free tools, with no account or subscription.
 
-| Flights | Space |
-| --- | --- |
-| Aircraft identity cards and estimated flight phases | Calculated satellite and ISS positions |
-| Detailed map layers and a worldwide airport directory | Predicted orbital trajectories and day/night shading |
-| Following, favorites, and session trails | Search by name, NORAD, or COSPAR |
+## Tools I use
 
-**[Download for Windows](https://github.com/Boyhood-D/Airview/releases/latest)** · [User guide](https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md) · [Release notes](https://github.com/Boyhood-D/Airview/blob/main/CHANGELOG.md)
+<p>
+<img src="https://img.shields.io/badge/JavaScript-0d131e?style=flat-square&logo=javascript" alt="JavaScript">
+<img src="https://img.shields.io/badge/Electron-0d131e?style=flat-square&logo=electron&logoColor=9feaf9" alt="Electron">
+<img src="https://img.shields.io/badge/Node.js-0d131e?style=flat-square&logo=nodedotjs" alt="Node.js">
+<img src="https://img.shields.io/badge/C%23%20%C2%B7%20WPF-0d131e?style=flat-square" alt="C# and WPF">
+<img src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS-0d131e?style=flat-square&logo=html5" alt="HTML and CSS">
+</p>
 
-### RailView Switzerland
+## Get in touch
 
-**An interactive map for following passenger trains across Switzerland.** Positions are recalculated every few seconds from the Swiss timetable, with a "follow this train" mode. Interface in French.
-
-**[Open in your browser](https://boyhood-d.github.io/railview-switzerland/)** · [Downloads](https://github.com/Boyhood-D/railview-switzerland/releases/latest) · [Data sources](https://github.com/Boyhood-D/railview-switzerland/blob/main/docs/DATA.md) · [Changelog](https://github.com/Boyhood-D/railview-switzerland/blob/main/CHANGELOG.md)
-
-## Approach
-
-- **Clarity:** focused interfaces and useful information.
-- **Transparency:** visible data sources, coverage limits, and estimates.
-- **Accessibility:** free software, with no account or paid subscription.
-
-## Feedback & contributions
-
-Found a problem or have a focused suggestion? Open an issue on [Airview](https://github.com/Boyhood-D/Airview/issues) or [RailView](https://github.com/Boyhood-D/railview-switzerland/issues). Each project has its own contribution guide.
-
-<sub>These tools are for personal observation. Public data depend on provider coverage; flight phases, orbital and train positions are estimates. Never use them for operational navigation or traffic control.</sub>
+Found a problem or have an idea? Open an issue on [Airview](https://github.com/Boyhood-D/Airview/issues) or [RailView Switzerland](https://github.com/Boyhood-D/railview-switzerland/issues).
