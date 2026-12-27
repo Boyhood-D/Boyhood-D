@@ -25,6 +25,8 @@
 </tr>
 </table>
 
+Release notes, guides and issue trackers are gathered in the [project directory](https://github.com/Boyhood-D/Boyhood-Project-public).
+
 ## How I build
 
 - **Clear:** focused screens that show useful information first.
