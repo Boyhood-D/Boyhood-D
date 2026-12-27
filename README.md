@@ -16,11 +16,11 @@
 <p><a href="https://github.com/Boyhood-D/Airview/releases/latest">Download</a> · <a href="https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md">User guide</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Boyhood-D/railview-switzerland"><img src="https://raw.githubusercontent.com/Boyhood-D/railview-switzerland/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
-<h3><a href="https://github.com/Boyhood-D/railview-switzerland">RailView Switzerland</a></h3>
+<a href="https://github.com/Boyhood-D/railview"><img src="https://raw.githubusercontent.com/Boyhood-D/railview/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
+<h3><a href="https://github.com/Boyhood-D/railview">RailView Switzerland</a></h3>
 <p>Watch passenger trains move across Switzerland and follow one to its next stops.</p>
 <p><strong>Browser · Works offline · JavaScript</strong></p>
-<p><a href="https://boyhood-d.github.io/railview-switzerland/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview-switzerland/releases/latest">Downloads</a></p>
+<p><a href="https://boyhood-d.github.io/railview/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview/releases/latest">Downloads</a></p>
 </td>
 </tr>
 </table>
@@ -45,4 +45,4 @@ Release notes, guides and issue trackers are gathered in the [project directory]
 
 ## Get in touch
 
-Found a problem or have an idea? Open an issue on [Airview](https://github.com/Boyhood-D/Airview/issues) or [RailView Switzerland](https://github.com/Boyhood-D/railview-switzerland/issues).
+Found a problem or have an idea? Open an issue on [Airview](https://github.com/Boyhood-D/Airview/issues) or [RailView Switzerland](https://github.com/Boyhood-D/railview/issues).
