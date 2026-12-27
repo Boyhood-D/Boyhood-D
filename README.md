@@ -1,29 +1,26 @@
-<p align="center"><img src="docs/readme/banner.png" alt="Boyhood: passionate about technology and new solutions"></p>
+<p align="center"><img src="docs/readme/banner.png" alt="Boyhood: clear tools made from public data, starting with the trains of Switzerland"></p>
 
 ## Hello, I'm Boyhood
 
-**I'm passionate about technology and new solutions.** I turn public data into free, clear tools that anyone can open and explore, from aircraft and satellites to Swiss trains.
+**I'm passionate about technology and new solutions.** I turn public data into free, clear tools that anyone can open. My main project is RailView, a live map of the trains in Switzerland.
 
-## Projects
+## Main project
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Boyhood-D/Airview"><img src="https://raw.githubusercontent.com/Boyhood-D/Airview/main/docs/readme/banner.png" alt="Airview"></a>
-<h3><a href="https://github.com/Boyhood-D/Airview">Airview</a></h3>
-<p>Follow aircraft on a detailed map and explore satellites around a rotating Earth.</p>
-<p><strong>Windows · Portable · Electron</strong></p>
-<p><a href="https://github.com/Boyhood-D/Airview/releases/latest">Download</a> · <a href="https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md">User guide</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Boyhood-D/railview"><img src="https://raw.githubusercontent.com/Boyhood-D/railview/main/docs/readme/banner.png" alt="RailView Switzerland"></a>
-<h3><a href="https://github.com/Boyhood-D/railview">RailView Switzerland</a></h3>
-<p>Watch passenger trains move across Switzerland and follow one to its next stops.</p>
-<p><strong>Browser · Works offline · JavaScript</strong></p>
-<p><a href="https://boyhood-d.github.io/railview/">Open the map</a> · <a href="https://github.com/Boyhood-D/railview/releases/latest">Downloads</a></p>
-</td>
-</tr>
-</table>
+<a href="https://boyhood-d.github.io/railview/"><img src="https://raw.githubusercontent.com/Boyhood-D/railview/main/docs/readme/banner.png" alt="RailView: the passenger trains of Switzerland on a live map"></a>
+
+### [RailView Switzerland](https://github.com/Boyhood-D/railview)
+
+A live map of the passenger trains in Switzerland. Follow a train along its tracks, see delays and platform changes, plan a journey, and check the coaches and expected crowding of SBB trains. It runs in the browser on phones, tablets and computers, with nothing to install.
+
+**[Open the map](https://boyhood-d.github.io/railview/)** · [Release notes](https://github.com/Boyhood-D/railview/blob/main/CHANGELOG.md) · [Downloads](https://github.com/Boyhood-D/railview/releases/latest)
+
+## Also by me
+
+### [Airview](https://github.com/Boyhood-D/Airview)
+
+Follow aircraft on a detailed map and explore satellites around a rotating Earth. A free, portable app for Windows.
+
+**[Download](https://github.com/Boyhood-D/Airview/releases/latest)** · [User guide](https://github.com/Boyhood-D/Airview/blob/main/docs/USER_GUIDE.md) · [Release notes](https://github.com/Boyhood-D/Airview/blob/main/CHANGELOG.md)
 
 Release notes, guides and issue trackers are gathered in the [project directory](https://github.com/Boyhood-D/Boyhood-Project-public).
 
@@ -45,4 +42,4 @@ Release notes, guides and issue trackers are gathered in the [project directory]
 
 ## Get in touch
 
-Found a problem or have an idea? Open an issue on [Airview](https://github.com/Boyhood-D/Airview/issues) or [RailView Switzerland](https://github.com/Boyhood-D/railview/issues).
+Found a problem or have an idea? Open an issue on [RailView Switzerland](https://github.com/Boyhood-D/railview/issues) or [Airview](https://github.com/Boyhood-D/Airview/issues).
