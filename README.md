@@ -16,6 +16,14 @@ A live map of the passenger trains in Switzerland. See the next train at your st
 
 ## Also by me
 
+<a href="https://boyhood-d.github.io/bikeview/"><img src="https://raw.githubusercontent.com/Boyhood-D/bikeview/main/docs/readme/banner.png" alt="BikeView: bike rides in Switzerland, made for your bike and the weather"></a>
+
+### [BikeView Switzerland](https://github.com/Boyhood-D/bikeview)
+
+Plan bike rides in Switzerland. Ask for a loop or a route, see whether your battery will last in the weather of the day, and follow the way from your pocket. It runs in the browser, in four languages, with an optional account. In beta.
+
+**[Open the planner](https://boyhood-d.github.io/bikeview/)** · [Release notes](https://github.com/Boyhood-D/bikeview/blob/main/CHANGELOG.md) · [Privacy](https://github.com/Boyhood-D/bikeview/blob/main/docs/PRIVACY.md)
+
 ### [Airview](https://github.com/Boyhood-D/Airview)
 
 Follow aircraft on a detailed map and explore satellites around a rotating Earth. A free, portable app for Windows.
@@ -28,7 +36,7 @@ Release notes, guides and issue trackers are gathered in the [project directory]
 
 - **Clear:** focused screens that show useful information first.
 - **Honest:** visible sources, with estimates labelled as estimates.
-- **Open to everyone:** free tools, with no account or subscription.
+- **Open to everyone:** free tools, with no subscription and no account required.
 
 ## Tools I use
 
@@ -42,4 +50,4 @@ Release notes, guides and issue trackers are gathered in the [project directory]
 
 ## Get in touch
 
-Found a problem or have an idea? Open an issue on [RailView Switzerland](https://github.com/Boyhood-D/railview/issues) or [Airview](https://github.com/Boyhood-D/Airview/issues).
+Found a problem or have an idea? Open an issue on [RailView Switzerland](https://github.com/Boyhood-D/railview/issues), [BikeView Switzerland](https://github.com/Boyhood-D/bikeview/issues) or [Airview](https://github.com/Boyhood-D/Airview/issues).
