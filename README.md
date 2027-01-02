@@ -20,7 +20,7 @@ A live map of the passenger trains in Switzerland. See the next train at your st
 
 ### [BikeView Switzerland](https://github.com/Boyhood-D/bikeview)
 
-Plan bike rides in Switzerland. Ask for a loop or a route, see whether your battery will last in the weather of the day, and follow the way from your pocket. It runs in the browser, in four languages, with an optional account. In beta.
+Plan bike rides in Switzerland. Ask for a flat or hilly loop, or a route, see whether your battery will last in the weather of the day, and follow the way from your pocket. A weekly training plan goes with it. It runs in the browser, in four languages, with an optional account. In beta.
 
 **[Open the planner](https://boyhood-d.github.io/bikeview/)** · [Release notes](https://github.com/Boyhood-D/bikeview/blob/main/CHANGELOG.md) · [Privacy](https://github.com/Boyhood-D/bikeview/blob/main/docs/PRIVACY.md)
 
